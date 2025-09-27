@@ -2,10 +2,20 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "strict": true,
+    "baseUrl": "./",
     "paths": {
       "@/*": [
         "./*"
-      ]
+      ],
+      "@assets/*": ["assets/*"],
+      "@screens/*": ["screens/*"],
+      "@components/*": ["components/*"],
+      "@type/*": ["type/*"],
+      "@locales/*": ["locales/*"],
+      "@configs/*": ["configs/*"],
+      "@reduxs/*": ["reduxs/*"],
+      "@utils/*": ["utils/*"],
+      "@contexts/*": ["contexts/*"]
     }
   },
   "include": [
